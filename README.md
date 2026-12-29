@@ -2,7 +2,7 @@
 
 ## Before publishing
 1. Open `index.html`.
-2. Replace both instances of `[YOUR SUPPORT EMAIL]` with a support email address you control.
+2. Replace both instances of dimakozadoev2@gmail.com with a support email address you control.
 3. Verify every data-handling statement against the extension source code. In particular, confirm whether any network requests, analytics, telemetry, remote services, or third-party SDKs transmit data.
 4. If the extension sends any data off-device, revise Sections 4 and 5 to describe exactly what is sent, to whom, and why.
 
