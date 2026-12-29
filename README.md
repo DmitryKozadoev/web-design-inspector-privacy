@@ -1,20 +1,16 @@
-# Web Design Inspector — Privacy Policy page
+# Web Design Inspector Privacy Policy — update
 
-## Before publishing
-1. Open `index.html`.
-2. Replace both instances of dimakozadoev2@gmail.com with a support email address you control.
-3. Verify every data-handling statement against the extension source code. In particular, confirm whether any network requests, analytics, telemetry, remote services, or third-party SDKs transmit data.
-4. If the extension sends any data off-device, revise Sections 4 and 5 to describe exactly what is sent, to whom, and why.
+This archive contains a revised `index.html` for the existing GitHub Pages repository.
 
-## Publish with GitHub Pages
-1. Create a new **public** GitHub repository, for example `web-design-inspector-privacy`.
-2. Upload `index.html` to the repository root (not inside another folder).
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then save.
-6. Wait for GitHub Pages to publish. The URL will usually be:
-   `https://YOUR-GITHUB-USERNAME.github.io/web-design-inspector-privacy/`
-7. Open the URL in an incognito/private window to confirm it is publicly accessible.
-8. Add that exact URL to the Privacy Policy field in the Chrome Web Store Developer Dashboard.
+## Publish the update
+1. Download and extract this ZIP.
+2. Open your GitHub repository: https://github.com/dmitrykozadoev/web-design-inspector-privacy
+3. Replace the existing `index.html` with the new one from this archive.
+4. Commit the change to the `main` branch.
+5. Wait for GitHub Pages to redeploy, then open:
+   https://dmitrykozadoev.github.io/web-design-inspector-privacy/
 
-The repository name and URL are examples. Use the actual URL shown by GitHub Pages.
+## Important verification before publication
+This version reflects the audit you supplied: history/local library data in `chrome.storage.local`, preferences in `chrome.storage.sync`, screenshot data in history, and direct remote image requests for previews.
+
+Before using it as the final legal disclosure, verify those details against the release build and check whether any other feature stores screenshots or page URLs. If implementation differs, update the policy to match the code.
