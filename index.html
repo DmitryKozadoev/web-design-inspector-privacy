@@ -1,98 +1,80 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for Web Design Inspector, a Chrome extension for inspecting website design and CSS.">
-  <title>Privacy Policy — Web Design Inspector</title>
-  <style>
-    :root{color-scheme:dark;--bg:#101114;--panel:#191b20;--text:#f5f5f5;--muted:#a1a1aa;--accent:#a78bfa;--line:#30323a}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    header{border-bottom:1px solid var(--line);background:linear-gradient(135deg,#171421,#101114)}
-    .wrap{width:min(900px,calc(100% - 40px));margin:auto}
-    header .wrap{padding:54px 0 42px}
-    .brand{display:flex;align-items:center;gap:14px;margin-bottom:26px}
-    .mark{width:48px;height:48px;border-radius:14px;background:#211a35;display:grid;place-items:center;border:1px solid #554080;color:var(--accent);font-size:25px;font-weight:800}
-    h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 10px;letter-spacing:-.03em}
-    .subtitle{color:var(--muted);margin:0}
-    main{padding:34px 0 70px}
-    article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,38px)}
-    h2{font-size:19px;margin:30px 0 8px;color:#ddd6fe}
-    h2:first-of-type{margin-top:0}
-    p,li{color:#d4d4d8}
-    a{color:var(--accent);text-underline-offset:3px}
-    .meta{font-size:14px;color:var(--muted)}
-    .notice{border:1px solid #6d5325;background:#2a2114;border-radius:12px;padding:14px 16px;margin:22px 0;color:#f5d9a8}
-    footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:13px}
-    code{color:#ddd6fe}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for the Web Design Inspector Chrome extension.">
+<title>Privacy Policy — Web Design Inspector</title>
+<style>
+:root{color-scheme:dark;--bg:#101114;--panel:#191b20;--text:#f5f5f5;--muted:#a1a1aa;--accent:#a78bfa;--line:#30323a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{border-bottom:1px solid var(--line);background:linear-gradient(135deg,#211a35,#101114)}
+.wrap{width:min(900px,calc(100% - 40px));margin:auto}header .wrap{padding:48px 0 38px}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:24px}.mark{width:48px;height:48px;border-radius:14px;background:#211a35;display:grid;place-items:center;border:1px solid #554080;color:var(--accent);font-size:25px;font-weight:800}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 10px;letter-spacing:-.03em}.subtitle,.meta{color:var(--muted)}.subtitle{margin:0}.meta{font-size:14px}
+main{padding:32px 0 64px}article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,38px)}
+h2{font-size:19px;margin:28px 0 8px;color:#ddd6fe}h2:first-of-type{margin-top:0}p,li{color:#d4d4d8}a{color:var(--accent);text-underline-offset:3px}
+.notice{border:1px solid #6d5325;background:#2a2114;border-radius:12px;padding:14px 16px;margin:0 0 24px;color:#f5d9a8}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:13px}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="brand">
-      <div class="mark" aria-hidden="true">⌘</div>
-      <div><strong>WEB DESIGN INSPECTOR</strong><div class="meta">Chrome extension</div></div>
-    </div>
-    <h1>Privacy Policy</h1>
-    <p class="subtitle">How Web Design Inspector handles information.</p>
-    <p class="meta">Last updated: December 30, 2026</p>
-  </div>
-</header>
-<main class="wrap">
-<article>
-  <div class="notice">
-    <strong>Publisher checklist:</strong> Before publishing this page, replace
-    <code>dimakozadoev2@gmail.com</code> and verify that the extension's source code
-    matches the data practices described below. Do not publish claims that have
-    not been confirmed by a code audit.
-  </div>
+<header><div class="wrap">
+  <div class="brand"><div class="mark" aria-hidden="true">⌘</div><div><strong>WEB DESIGN INSPECTOR</strong><div class="meta">Chrome extension</div></div></div>
+  <h1>Privacy Policy</h1><p class="subtitle">How Web Design Inspector accesses, uses and stores information.</p>
+  <p class="meta">Last updated: December 30, 2026</p>
+</div></header>
+<main class="wrap"><article>
+<h2>1. About this extension</h2>
+<p>Web Design Inspector is a Chrome extension for inspecting webpage elements, typography, colors, computed CSS properties, spacing, shadows and visual assets. It also provides a Design Library, inspection history and user-initiated export tools.</p>
 
-  <h2>1. About this extension</h2>
-  <p>Web Design Inspector is a Chrome extension that helps users inspect webpage elements, typography, colors, CSS properties, spacing, shadows and visual assets. It also provides local design collections, inspection history and export tools.</p>
+<h2>2. Information accessed and processed</h2>
+<p>When you use the relevant inspection features, the extension may access information from the webpage you choose to inspect, including:</p>
+<ul>
+<li>Element tag names, IDs, class names and generated CSS selectors.</li>
+<li>Computed CSS properties, typography, dimensions, layout values and color values.</li>
+<li>Image, SVG and other asset URLs, formats and dimensions.</li>
+<li>The inspected page's URL, domain and title, where used to identify the source of a saved item or history entry.</li>
+<li>The visible-tab screenshot when you explicitly request a PNG capture or when a screenshot is saved as part of an inspection-history record.</li>
+</ul>
+<p>The extension also processes information you create or configure, such as Design Library collections and entries, theme preferences, other settings and inspection-history records.</p>
 
-  <h2>2. Information processed by the extension</h2>
-  <p>When a user invokes the relevant features, the extension may access and process information from the active webpage, such as:</p>
-  <ul>
-    <li>Element details, including tag names, IDs, classes and selectors.</li>
-    <li>Computed CSS styles, typography, dimensions and color values.</li>
-    <li>Image and asset URLs, formats and dimensions.</li>
-    <li>The page URL and title associated with an inspection or history entry.</li>
-    <li>A screenshot of the visible tab when the user explicitly requests a PNG export.</li>
-  </ul>
-  <p>The extension also processes information the user creates, such as saved design-library items, collections, preferences and inspection history.</p>
+<h2>3. How information is used</h2>
+<p>The information described above is used only to provide the extension's features: identifying selected elements, displaying their design and CSS properties, showing asset previews, saving design references, maintaining the inspection history, and creating exports requested by you.</p>
+<p>The extension does not use this information for advertising, profiling, or purposes unrelated to its website-inspection functionality.</p>
 
-  <h2>3. How information is used</h2>
-  <p>This information is used to provide the extension's requested features: inspecting webpage design, displaying CSS and asset details, saving user-selected references, maintaining inspection history, and creating exports requested by the user.</p>
-  <p>Webpage information is not intended to be used for advertising, profiling, or purposes unrelated to the extension's core functionality.</p>
+<h2>4. Storage and synchronization</h2>
+<p>Inspection history and Design Library data are stored in Chrome extension local storage on your device. History entries may include the inspected page URL, element identifiers and selector, computed CSS data, date and a screenshot associated with the entry.</p>
+<p>Extension preferences stored using Chrome's sync storage may be synchronized by Chrome across browsers where you are signed in and Chrome Sync is enabled. This synchronization is provided by Chrome and is subject to Google's applicable privacy terms and settings.</p>
+<p>The extension does not operate its own account system or backend server, and the developer does not receive the locally stored inspection history or Design Library data.</p>
 
-  <h2>4. Storage and sharing</h2>
-  <p><strong>Confirm this section against the actual source code before publication.</strong> If accurate, the extension stores settings, history and saved design-library information locally using Chrome extension storage. The extension does not require an account.</p>
-  <p>Under the intended local-only design, inspected webpage information and saved extension data are not transmitted to the developer or other external servers. The extension does not sell user data.</p>
-  <p>Information may leave the browser when the user explicitly uses a browser or operating-system feature to download, copy, or otherwise share an export. The user controls that action.</p>
+<h2>5. Asset previews and external website requests</h2>
+<p>If you choose to view an image preview or download an asset in Asset Finder, Chrome may request that image directly from the server hosting the asset. That server may receive standard connection information, such as your IP address and browser request information, and may handle the request under its own privacy policy. This request is made to retrieve the selected asset; the extension does not send your saved Design Library or inspection-history records to that server.</p>
 
-  <h2>5. Permissions</h2>
-  <p>The extension requests browser permissions to open its side panel, access the active webpage for inspection, store settings and saved items, and support user-initiated exports and clipboard operations. Website access is used to provide the inspection features.</p>
+<h2>6. Exports and sharing</h2>
+<p>When you explicitly export or copy information, the resulting CSS, JSON, CSV or PNG content is provided to the browser's download or clipboard feature. Exported files may contain webpage design information. Depending on the export type, this can include element details, CSS properties, page-related information or a screenshot. You control where downloaded files are saved and where copied information is pasted or shared.</p>
 
-  <h2>6. Data retention and deletion</h2>
-  <p>Locally stored history, settings and saved items remain in the browser until the user deletes them, clears extension data, or removes the extension. Users can use the extension's data-management settings where available. Exported files are stored wherever the user chooses to save them and are managed by the user.</p>
+<h2>7. Data sharing and sale</h2>
+<p>The developer does not sell user data. The extension does not send inspected webpage content, inspection history or Design Library records to the developer or to analytics, advertising or telemetry services. Chrome Sync and the hosting server for an asset you choose to preview are described in Sections 4 and 5.</p>
 
-  <h2>7. Security</h2>
-  <p>The extension is designed to process webpage information for its stated functionality and to store extension data using Chrome's extension storage mechanisms. No method of storage or transmission is completely risk-free; users should avoid saving sensitive information in design collections or exports.</p>
+<h2>8. Data retention and deletion</h2>
+<p>Local inspection-history and Design Library records remain in Chrome extension storage until you delete individual entries, clear the relevant data in the extension's settings, or remove the extension. Settings stored in Chrome Sync may remain synchronized according to your Chrome Sync configuration. Downloaded exports and copied content are managed separately by you through Chrome and your operating system.</p>
 
-  <h2>8. Children's privacy</h2>
-  <p>Web Design Inspector is a general-purpose website design and development tool and is not designed to collect personal information from children.</p>
+<h2>9. Permissions and webpage access</h2>
+<p>Browser permissions are used to open the side panel, access webpages for inspection, store extension settings and saved items, and support user-requested downloads, screenshots and clipboard operations. The extension accesses webpage information to provide its stated inspection features.</p>
 
-  <h2>9. Changes to this policy</h2>
-  <p>This policy may be updated if the extension's features or data practices change. The latest version will be published at this URL, with the updated date shown above.</p>
+<h2>10. Security</h2>
+<p>The extension is designed to process webpage information for its stated features and to store extension data using Chrome's extension storage APIs. Do not save sensitive personal information in design collections or exports. No storage or transmission method can be guaranteed to be completely secure.</p>
 
-  <h2>10. Contact</h2>
-  <p>For questions about this Privacy Policy or the extension's data practices, contact:</p>
-  <p><strong>Web Design Inspector Support</strong><br>
-  Email: <a href="mailto:dimakozadoev2@gmail.com">dimakozadoev2@gmail.com</a></p>
-</article>
-</main>
+<h2>11. Children's privacy</h2>
+<p>Web Design Inspector is a general-purpose website design and development tool and is not designed to collect personal information from children.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>This policy may be updated if the extension's functionality or data practices change. The latest version will be published at this URL, with the updated date shown above.</p>
+
+<h2>13. Contact</h2>
+<p>For questions about this Privacy Policy or the extension's data practices, contact:</p>
+<p><strong>Web Design Inspector Support</strong><br>Email: <a href="mailto:dimakozadoev2@gmail.com">dimakozadoev2@gmail.com</a></p>
+</article></main>
 <footer><div class="wrap">© 2026 Web Design Inspector. Privacy Policy.</div></footer>
-</body>
-</html>
+</body></html>
